@@ -38,7 +38,7 @@ Atualmente curso Engenharia de Software e sigo aprofundando minha base técnica 
 
 | Uso no dia a dia | Em evolução | Contexto profissional |
 | --- | --- | --- |
-| JavaScript, AngularJS, Cordova, HTML, CSS, APIs REST | React, TypeScript, organização front-end, arquitetura de componentes | ERP, integrações, aplicações mobile/web, sistemas legados e modernos |
+| JavaScript, AngularJS, Cordova, HTML, CSS, APIs REST | React, Angular, TypeScript, organização front-end, arquitetura de componentes | ERP, integrações, aplicações mobile/web, sistemas legados e modernos |
 
 </div>
 
@@ -112,7 +112,7 @@ Essa evolução aparece principalmente em três frentes:
       <a href="https://github.com/ya-labs/SVNFlow">Acessar repositório</a>
     </td>
     <td width="50%">
-      <h3>Yahub</h3>
+      <h3>YA Hub</h3>
       <p>
         Portal da organização YA-LABS em fase de idealização para consolidar estudos e práticas modernas em uma aplicação mais completa,
         com foco em front-end bem estruturado.
