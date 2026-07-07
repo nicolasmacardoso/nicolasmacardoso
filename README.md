@@ -103,7 +103,7 @@ Essa evolução aparece principalmente em três frentes:
     <td width="50%">
       <h3>SVNFlow</h3>
       <p>
-        Aplicativo desktop local em desenvolvimento que apoia fluxos em que Git organiza alterações
+        Aplicativo desktop local que apoia fluxos em que Git organiza alterações
         de desenvolvimento e SVN permanece como destino oficial de publicação.
       </p>
       <p>
