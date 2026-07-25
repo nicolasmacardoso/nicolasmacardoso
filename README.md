@@ -120,6 +120,7 @@ Essa evolução aparece principalmente em três frentes:
       <p>
         <strong>Foco previsto:</strong> React, TypeScript, arquitetura front-end e experiência de usuário.
       </p>
+      <a href="https://github.com/ya-labs/YAHub">Acessar repositório</a>
     </td>
   </tr>
 </table>
