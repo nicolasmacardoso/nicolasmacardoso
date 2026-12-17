@@ -1,139 +1,66 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0F172A,50:2563EB,100:22C55E&text=Nícolas%20Machado%20Cardoso&fontColor=FFFFFF&fontSize=34&fontAlignY=36&desc=Desenvolvimento%20Full-stack%20%7C%20Frontend%20%7C%20ERP%20%7C%20Integrações&descColor=E5E7EB&descSize=16&descAlignY=58" alt="Cabeçalho do perfil" />
-</div>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0F172A,60:1D4ED8,100:38BDF8&text=Nícolas%20Machado%20Cardoso&fontColor=FFFFFF&fontSize=36&fontAlignY=36&desc=Desenvolvedor%20Full-Stack%20%7C%20ERP%2C%20Web%2C%20Mobile%20e%20Agentes%20de%20IA&descColor=E5E7EB&descSize=16&descAlignY=58" alt="Nícolas Machado Cardoso, desenvolvedor full-stack: ERP, web, mobile e agentes de IA" />
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/nicolasmacardoso/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:nicolasmacardoso@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://www.instagram.com/yoriyoi/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-</div>
-
----
-
-## Sobre mim
-
-Sou desenvolvedor full-stack com foco forte em front-end, atuando com sistemas corporativos, ERP, integrações e aplicações web/mobile. No dia a dia, trabalho com JavaScript, AngularJS, Cordova, Progress/OpenEdge, HTML, CSS e consumo de APIs REST.
-
-Gosto de entender o problema antes de escrever código. Meu foco é criar soluções úteis, organizadas e fáceis de manter, conectando regra de negócio, interface e integração de forma clara para o usuário final e para o time que continua o projeto.
-
-Atualmente curso Engenharia de Software e sigo aprofundando minha base técnica em JavaScript, React, TypeScript, arquitetura front-end e integração com APIs. Também venho aprimorando minha gestão, liderança e visão de processo, coordenando projetos, organizando fluxo de trabalho e apoiando a evolução técnica de pessoas do time.
-
----
-
-## Stack e ferramentas
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,angular,nodejs,html,css,git,github,vscode" alt="Tecnologias principais" />
+  <a href="https://www.linkedin.com/in/nicolasmacardoso/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:nicolasmacardoso@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://www.instagram.com/yoriyoi/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </div>
 
 <br />
 
-<div align="center">
+Trabalho com ERP desde 2024, do programa em Progress OpenEdge no servidor ao aplicativo que a equipe de vendas usa em campo. Hoje, o que mais venho aprofundando é o **desenvolvimento com agentes de IA**: uso Claude Code e Codex no dia a dia e crio ferramentas para que eles trabalhem com contexto, regras e revisão.
 
-| Uso no dia a dia | Em evolução | Contexto profissional |
+📍 Criciúma, SC · 🏢 Agrosys · 🎓 Engenharia de Software na SATC
+
+## 🤖 Agentes de IA
+
+Meu principal projeto é o **[YABook](https://github.com/ya-labs/YABook)**, um ecossistema para pessoas e agentes seguirem o mesmo processo de desenvolvimento.
+
+| Parte | O que faz |
+| --- | --- |
+| **Plugin** | Leva o fluxo de issue, branch, commit e Pull Request para o Claude Code e o Codex, com hooks que barram operações Git de risco. |
+| **Tasks** | Reúne tarefas em quadro web, linha de comando e extensão para VS Code, ligadas às issues e às conversas com os agentes. |
+| **Memory** | Guarda o que já foi aprendido em uma base versionada em Git, com busca textual e busca semântica local opcional. |
+
+O agente acelera a investigação e a escrita. A decisão, a revisão e a responsabilidade pelo código continuam comigo.
+
+## 🧭 Comitê de IA
+
+Desde dezembro de 2026, coordeno o **comitê de IA da área Comercial da Agrosys**, formado por três pessoas. Cuido de três frentes:
+
+- **Reuniões:** pauta, condução e acompanhamento do que foi combinado.
+- **Catálogo de ferramentas:** levantamento das opções de IA que podem ajudar a área.
+- **Triagem de ideias:** organização das propostas que seguem para a gestão.
+
+## 💼 No dia a dia
+
+- **ERP:** telas, relatórios e rotinas de pedidos, crédito, comissões e faturamento em Progress OpenEdge e WebSpeed.
+- **Mobile:** aplicativos Cordova e AngularJS integrados ao ERP, com uso offline e sincronização.
+- **Diagnóstico:** investigação da causa raiz, do aplicativo ao banco, e ajuste de consultas lentas.
+
+## 🛠️ Tecnologias
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,react,angular,html,css,tailwind,nodejs,electron,cs,dotnet,py,sqlite,git,githubactions,vscode&perline=8" alt="JavaScript, TypeScript, React, AngularJS, HTML, CSS, Tailwind, Node.js, Electron, C#, .NET, Python, SQLite, Git, GitHub Actions e VS Code" />
+  <br /><br />
+  <img src="https://img.shields.io/badge/Progress_OpenEdge-1D4ED8?style=flat-square" alt="Progress OpenEdge" />
+  <img src="https://img.shields.io/badge/WebSpeed-1D4ED8?style=flat-square" alt="WebSpeed" />
+  <img src="https://img.shields.io/badge/Apache_Cordova-1D4ED8?style=flat-square" alt="Apache Cordova" />
+  <img src="https://img.shields.io/badge/SVN-1D4ED8?style=flat-square" alt="SVN" />
+  <img src="https://img.shields.io/badge/Claude_Code-0F172A?style=flat-square" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/Codex-0F172A?style=flat-square" alt="Codex" />
+</div>
+
+## 🚀 Outros projetos
+
+| Projeto | Sobre | Tecnologias |
 | --- | --- | --- |
-| JavaScript, AngularJS, Cordova, HTML, CSS, APIs REST | React, Angular, TypeScript, organização front-end, arquitetura de componentes | ERP, integrações, aplicações mobile/web, sistemas legados e modernos |
+| **[SVNFlow](https://github.com/ya-labs/SVNFlow)** | Aplicativo desktop para revisar, publicar e desfazer alterações em SVN a partir de projetos Git. | Electron, TypeScript |
+| **[LoL Remote](https://github.com/ya-labs/LoL-Remote)** | Controle do cliente de League of Legends pelo celular, com vídeo em tempo real. | C#, .NET, WebRTC |
+| **[CADE-O-DANO](https://github.com/ya-labs/CADE-O-DANO)** | Consulta de desempenho de jogadores pela Riot API. Projeto em equipe, em que atuo mais no frontend. | React, TypeScript, .NET |
 
-</div>
-
----
-
-## Aprofundamentos recentes
-
-Nos últimos meses, venho usando o [DevLab](https://github.com/ya-labs/DevLab) como base de estudo, prática e organização técnica. O repositório poderá reunir várias stacks ao longo do tempo, mas minha atuação principal nele é no **front-end**.
-
-Principais temas que venho aprofundando:
-
-- JavaScript moderno: arrays, objetos, funções, escopo, expressões, módulos e organização de código.
-- Assincronismo: callbacks, Promises, `async/await`, tratamento de erros e fluxos assíncronos.
-- Orientação a objetos em JavaScript: prototype, classes, `this`, `bind`, `call`, `apply` e `Map`.
-- Browser e DOM: motor JavaScript, manipulação de DOM, eventos e Web Storage.
-- HTTP e integração com APIs: Fetch API, REST, status HTTP, headers, CORS, autenticação, JWT, cookies, upload, paginação, filtros, retry, timeout e performance.
-- AngularJS e Cordova: estrutura de aplicação, ciclo de vida, digest cycle, banco local, SDK, Gradle e contexto mobile híbrido.
-- React: componentes, JSX, eventos, estado, props, componentização e tipagem de props.
-
----
-
-## Gestão e liderança
-
-Além da parte técnica, estou desenvolvendo uma visão mais forte de coordenação de projetos e trabalho em equipe. Tenho buscado melhorar a forma como organizo demandas, distribuo prioridades, acompanho evolução de tarefas e transformo conhecimento técnico em materiais, trilhas e orientações mais claras para outras pessoas.
-
-Essa evolução aparece principalmente em três frentes:
-
-- Organização de fluxo de desenvolvimento, documentação e acompanhamento de tarefas.
-- Coordenação de projetos com foco em clareza, entregas incrementais e manutenção.
-- Apoio ao desenvolvimento técnico de outras pessoas por meio de estudos guiados, revisão e materiais práticos.
-
----
-
-## Projetos em destaque
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3>DevLab</h3>
-      <p>
-        Laboratório de estudos, trilhas, exercícios e documentação técnica voltado à evolução em desenvolvimento front-end.
-        A proposta é organizar conhecimento de forma prática, progressiva e reutilizável, apoiando também treinamento e desenvolvimento de equipe.
-      </p>
-      <p>
-        <strong>Foco:</strong> JavaScript, React, AngularJS, Cordova, HTTP, APIs e documentação técnica.
-      </p>
-      <a href="https://github.com/ya-labs/DevLab">Acessar repositório</a>
-    </td>
-    <td width="50%">
-      <h3>CADE-O-DANO</h3>
-      <p>
-        Aplicação para consulta e análise de dados da API do League of Legends, com foco em experiência de uso,
-        histórico de buscas e integração com dados externos.
-      </p>
-      <p>
-        <strong>Foco:</strong> React, TypeScript, API REST, organização de UI e GitHub Pages.
-      </p>
-      <a href="https://github.com/ya-labs/CADE-O-DANO">Acessar repositório</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>SVNFlow</h3>
-      <p>
-        Aplicativo desktop local que apoia fluxos em que Git organiza alterações
-        de desenvolvimento e SVN permanece como destino oficial de publicação.
-      </p>
-      <p>
-        <strong>Foco:</strong> TypeScript, produto, fluxo de trabalho, validação, segurança operacional e documentação técnica.
-      </p>
-      <a href="https://github.com/ya-labs/SVNFlow">Acessar repositório</a>
-    </td>
-    <td width="50%">
-      <h3>YA Hub</h3>
-      <p>
-        Portal da organização YA-LABS em fase de idealização para consolidar estudos e práticas modernas em uma aplicação mais completa,
-        com foco em front-end bem estruturado.
-      </p>
-      <p>
-        <strong>Foco previsto:</strong> React, TypeScript, arquitetura front-end e experiência de usuário.
-      </p>
-      <a href="https://github.com/ya-labs/YAHub">Acessar repositório</a>
-    </td>
-  </tr>
-</table>
-
----
-
-## GitHub
+Mais projetos na **[YA LABS](https://github.com/ya-labs)**.
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nicolasmacardoso&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nicolasmacardoso&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
-</div>
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:22C55E,50:2563EB,100:0F172A" alt="Rodapé do perfil" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:38BDF8,40:1D4ED8,100:0F172A" alt="" />
 </div>
